@@ -16,3 +16,4 @@ web-report/
 
 package-lock.json
 yarn.lock
+config.bat
